@@ -29,9 +29,7 @@ Canonical files:
 ## Build / validate / test
 
 - There is nothing to build or validate yet: with no `charly.yml`, `charly box
-  validate` has no manifest to parse. The org-wide candy gate
-  (`opencharly/.github/.github/workflows/candy-validate.yml`) **skips cleanly** on a
-  repo with no `charly.yml`.
+  validate` has no manifest to parse.
 - The merge gate is the **org-wide** `charly/pr-validator` (required check
   `validate / validate`, defined in `opencharly/.github`); this repo has **no
   per-repo candy gate** and ships only `.github/workflows/tag-on-merge.yml`.
