@@ -25,7 +25,7 @@ today live in the VM/distro schema surfaces.
 ## Layout
 
 - `README.md` — this user overview.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
